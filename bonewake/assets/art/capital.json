@@ -1,0 +1,355 @@
+{
+ "frames": [
+  {
+   "filename": "decal_a",
+   "frame": {
+    "x": 272,
+    "y": 27,
+    "w": 9,
+    "h": 4
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 9,
+    "h": 4
+   },
+   "sourceSize": {
+    "w": 9,
+    "h": 4
+   },
+   "duration": 100
+  },
+  {
+   "filename": "decal_b",
+   "frame": {
+    "x": 258,
+    "y": 27,
+    "w": 13,
+    "h": 4
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 13,
+    "h": 4
+   },
+   "sourceSize": {
+    "w": 13,
+    "h": 4
+   },
+   "duration": 100
+  },
+  {
+   "filename": "far",
+   "frame": {
+    "x": 129,
+    "y": 158,
+    "w": 128,
+    "h": 44
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 128,
+    "h": 44
+   },
+   "sourceSize": {
+    "w": 128,
+    "h": 44
+   },
+   "duration": 100
+  },
+  {
+   "filename": "ground",
+   "frame": {
+    "x": 129,
+    "y": 203,
+    "w": 64,
+    "h": 30
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 64,
+    "h": 30
+   },
+   "sourceSize": {
+    "w": 64,
+    "h": 30
+   },
+   "duration": 100
+  },
+  {
+   "filename": "lantern/burn/0",
+   "frame": {
+    "x": 308,
+    "y": 0,
+    "w": 7,
+    "h": 14
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 7,
+    "h": 14
+   },
+   "sourceSize": {
+    "w": 7,
+    "h": 14
+   },
+   "duration": 140
+  },
+  {
+   "filename": "lantern/burn/1",
+   "frame": {
+    "x": 285,
+    "y": 13,
+    "w": 7,
+    "h": 14
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 7,
+    "h": 14
+   },
+   "sourceSize": {
+    "w": 7,
+    "h": 14
+   },
+   "duration": 140
+  },
+  {
+   "filename": "lantern/burn/2",
+   "frame": {
+    "x": 293,
+    "y": 15,
+    "w": 7,
+    "h": 14
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 7,
+    "h": 14
+   },
+   "sourceSize": {
+    "w": 7,
+    "h": 14
+   },
+   "duration": 140
+  },
+  {
+   "filename": "lantern/burn/3",
+   "frame": {
+    "x": 301,
+    "y": 15,
+    "w": 7,
+    "h": 14
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 7,
+    "h": 14
+   },
+   "sourceSize": {
+    "w": 7,
+    "h": 14
+   },
+   "duration": 140
+  },
+  {
+   "filename": "mid",
+   "frame": {
+    "x": 129,
+    "y": 97,
+    "w": 160,
+    "h": 60
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 160,
+    "h": 60
+   },
+   "sourceSize": {
+    "w": 160,
+    "h": 60
+   },
+   "duration": 100
+  },
+  {
+   "filename": "moon",
+   "frame": {
+    "x": 258,
+    "y": 0,
+    "w": 26,
+    "h": 26
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 26,
+    "h": 26
+   },
+   "sourceSize": {
+    "w": 26,
+    "h": 26
+   },
+   "duration": 100
+  },
+  {
+   "filename": "sky",
+   "frame": {
+    "x": 129,
+    "y": 0,
+    "w": 128,
+    "h": 96
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 128,
+    "h": 96
+   },
+   "sourceSize": {
+    "w": 128,
+    "h": 96
+   },
+   "duration": 100
+  },
+  {
+   "filename": "stand_a",
+   "frame": {
+    "x": 285,
+    "y": 0,
+    "w": 12,
+    "h": 12
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 12,
+    "h": 12
+   },
+   "sourceSize": {
+    "w": 12,
+    "h": 12
+   },
+   "duration": 100
+  },
+  {
+   "filename": "stand_b",
+   "frame": {
+    "x": 309,
+    "y": 15,
+    "w": 8,
+    "h": 11
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 8,
+    "h": 11
+   },
+   "sourceSize": {
+    "w": 8,
+    "h": 11
+   },
+   "duration": 100
+  },
+  {
+   "filename": "stand_c",
+   "frame": {
+    "x": 298,
+    "y": 0,
+    "w": 9,
+    "h": 14
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 9,
+    "h": 14
+   },
+   "sourceSize": {
+    "w": 9,
+    "h": 14
+   },
+   "duration": 100
+  },
+  {
+   "filename": "zenith",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 128,
+    "h": 256
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 128,
+    "h": 256
+   },
+   "sourceSize": {
+    "w": 128,
+    "h": 256
+   },
+   "duration": 100
+  }
+ ],
+ "meta": {
+  "app": "https://www.aseprite.org/",
+  "version": "1.3.18.6-x64",
+  "image": "capital.png",
+  "format": "RGBA8888",
+  "size": {
+   "w": 317,
+   "h": 256
+  },
+  "scale": "1",
+  "frameTags": [
+   {
+    "name": "lantern/burn",
+    "from": 4,
+    "to": 7,
+    "direction": "forward",
+    "color": "#000000ff"
+   }
+  ],
+  "slices": []
+ }
+}
