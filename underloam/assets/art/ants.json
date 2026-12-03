@@ -1,0 +1,222 @@
+{
+ "frames": [
+  {
+   "filename": "ant/walk/0",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 8,
+    "h": 5
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 8,
+    "h": 5
+   },
+   "sourceSize": {
+    "w": 8,
+    "h": 5
+   },
+   "duration": 120
+  },
+  {
+   "filename": "ant/walk/1",
+   "frame": {
+    "x": 9,
+    "y": 0,
+    "w": 8,
+    "h": 5
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 8,
+    "h": 5
+   },
+   "sourceSize": {
+    "w": 8,
+    "h": 5
+   },
+   "duration": 120
+  },
+  {
+   "filename": "ant/food/0",
+   "frame": {
+    "x": 18,
+    "y": 0,
+    "w": 8,
+    "h": 5
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 8,
+    "h": 5
+   },
+   "sourceSize": {
+    "w": 8,
+    "h": 5
+   },
+   "duration": 120
+  },
+  {
+   "filename": "ant/food/1",
+   "frame": {
+    "x": 0,
+    "y": 6,
+    "w": 8,
+    "h": 5
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 8,
+    "h": 5
+   },
+   "sourceSize": {
+    "w": 8,
+    "h": 5
+   },
+   "duration": 120
+  },
+  {
+   "filename": "ant/leaf/0",
+   "frame": {
+    "x": 9,
+    "y": 6,
+    "w": 8,
+    "h": 5
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 8,
+    "h": 5
+   },
+   "sourceSize": {
+    "w": 8,
+    "h": 5
+   },
+   "duration": 120
+  },
+  {
+   "filename": "ant/leaf/1",
+   "frame": {
+    "x": 18,
+    "y": 6,
+    "w": 8,
+    "h": 5
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 8,
+    "h": 5
+   },
+   "sourceSize": {
+    "w": 8,
+    "h": 5
+   },
+   "duration": 120
+  },
+  {
+   "filename": "ant/soil/0",
+   "frame": {
+    "x": 0,
+    "y": 12,
+    "w": 8,
+    "h": 5
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 8,
+    "h": 5
+   },
+   "sourceSize": {
+    "w": 8,
+    "h": 5
+   },
+   "duration": 120
+  },
+  {
+   "filename": "ant/soil/1",
+   "frame": {
+    "x": 9,
+    "y": 12,
+    "w": 8,
+    "h": 5
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 8,
+    "h": 5
+   },
+   "sourceSize": {
+    "w": 8,
+    "h": 5
+   },
+   "duration": 120
+  }
+ ],
+ "meta": {
+  "app": "https://www.aseprite.org/",
+  "version": "1.3.18.6-x64",
+  "image": "ants.png",
+  "format": "RGBA8888",
+  "size": {
+   "w": 26,
+   "h": 17
+  },
+  "scale": "1",
+  "frameTags": [
+   {
+    "name": "ant/walk",
+    "from": 0,
+    "to": 1,
+    "direction": "forward",
+    "color": "#000000ff"
+   },
+   {
+    "name": "ant/food",
+    "from": 2,
+    "to": 3,
+    "direction": "forward",
+    "color": "#000000ff"
+   },
+   {
+    "name": "ant/leaf",
+    "from": 4,
+    "to": 5,
+    "direction": "forward",
+    "color": "#000000ff"
+   },
+   {
+    "name": "ant/soil",
+    "from": 6,
+    "to": 7,
+    "direction": "forward",
+    "color": "#000000ff"
+   }
+  ],
+  "slices": []
+ }
+}

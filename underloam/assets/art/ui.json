@@ -1,0 +1,665 @@
+{
+ "frames": [
+  {
+   "filename": "bar_fill",
+   "frame": {
+    "x": 0,
+    "y": 17,
+    "w": 4,
+    "h": 4
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 4,
+    "h": 4
+   },
+   "sourceSize": {
+    "w": 4,
+    "h": 4
+   },
+   "duration": 100
+  },
+  {
+   "filename": "bar_track",
+   "frame": {
+    "x": 144,
+    "y": 15,
+    "w": 8,
+    "h": 6
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 8,
+    "h": 6
+   },
+   "sourceSize": {
+    "w": 8,
+    "h": 6
+   },
+   "duration": 100
+  },
+  {
+   "filename": "button/normal/0",
+   "frame": {
+    "x": 109,
+    "y": 0,
+    "w": 12,
+    "h": 14
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 12,
+    "h": 14
+   },
+   "sourceSize": {
+    "w": 12,
+    "h": 14
+   },
+   "duration": 100
+  },
+  {
+   "filename": "button/pressed/0",
+   "frame": {
+    "x": 122,
+    "y": 0,
+    "w": 12,
+    "h": 14
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 12,
+    "h": 14
+   },
+   "sourceSize": {
+    "w": 12,
+    "h": 14
+   },
+   "duration": 100
+  },
+  {
+   "filename": "button/disabled/0",
+   "frame": {
+    "x": 135,
+    "y": 0,
+    "w": 12,
+    "h": 14
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 12,
+    "h": 14
+   },
+   "sourceSize": {
+    "w": 12,
+    "h": 14
+   },
+   "duration": 100
+  },
+  {
+   "filename": "button_green/normal/0",
+   "frame": {
+    "x": 148,
+    "y": 0,
+    "w": 12,
+    "h": 14
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 12,
+    "h": 14
+   },
+   "sourceSize": {
+    "w": 12,
+    "h": 14
+   },
+   "duration": 100
+  },
+  {
+   "filename": "button_green/pressed/0",
+   "frame": {
+    "x": 161,
+    "y": 0,
+    "w": 12,
+    "h": 14
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 12,
+    "h": 14
+   },
+   "sourceSize": {
+    "w": 12,
+    "h": 14
+   },
+   "duration": 100
+  },
+  {
+   "filename": "button_green/disabled/0",
+   "frame": {
+    "x": 135,
+    "y": 0,
+    "w": 12,
+    "h": 14
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 12,
+    "h": 14
+   },
+   "sourceSize": {
+    "w": 12,
+    "h": 14
+   },
+   "duration": 100
+  },
+  {
+   "filename": "handle",
+   "frame": {
+    "x": 153,
+    "y": 15,
+    "w": 16,
+    "h": 3
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 16,
+    "h": 3
+   },
+   "sourceSize": {
+    "w": 16,
+    "h": 3
+   },
+   "duration": 100
+  },
+  {
+   "filename": "inset",
+   "frame": {
+    "x": 174,
+    "y": 0,
+    "w": 8,
+    "h": 8
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 8,
+    "h": 8
+   },
+   "sourceSize": {
+    "w": 8,
+    "h": 8
+   },
+   "duration": 100
+  },
+  {
+   "filename": "logo",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 91,
+    "h": 16
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 91,
+    "h": 16
+   },
+   "sourceSize": {
+    "w": 91,
+    "h": 16
+   },
+   "duration": 100
+  },
+  {
+   "filename": "panel",
+   "frame": {
+    "x": 92,
+    "y": 0,
+    "w": 16,
+    "h": 16
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 16,
+    "h": 16
+   },
+   "sourceSize": {
+    "w": 16,
+    "h": 16
+   },
+   "duration": 100
+  },
+  {
+   "filename": "pip/on/0",
+   "frame": {
+    "x": 170,
+    "y": 15,
+    "w": 3,
+    "h": 3
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 3,
+    "h": 3
+   },
+   "sourceSize": {
+    "w": 3,
+    "h": 3
+   },
+   "duration": 100
+  },
+  {
+   "filename": "pip/off/0",
+   "frame": {
+    "x": 5,
+    "y": 17,
+    "w": 3,
+    "h": 3
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 3,
+    "h": 3
+   },
+   "sourceSize": {
+    "w": 3,
+    "h": 3
+   },
+   "duration": 100
+  },
+  {
+   "filename": "row",
+   "frame": {
+    "x": 174,
+    "y": 9,
+    "w": 8,
+    "h": 8
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 8,
+    "h": 8
+   },
+   "sourceSize": {
+    "w": 8,
+    "h": 8
+   },
+   "duration": 100
+  },
+  {
+   "filename": "tab/on/0",
+   "frame": {
+    "x": 109,
+    "y": 15,
+    "w": 12,
+    "h": 12
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 12,
+    "h": 12
+   },
+   "sourceSize": {
+    "w": 12,
+    "h": 12
+   },
+   "duration": 100
+  },
+  {
+   "filename": "tab/off/0",
+   "frame": {
+    "x": 122,
+    "y": 15,
+    "w": 12,
+    "h": 12
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 12,
+    "h": 12
+   },
+   "sourceSize": {
+    "w": 12,
+    "h": 12
+   },
+   "duration": 100
+  },
+  {
+   "filename": "toast",
+   "frame": {
+    "x": 135,
+    "y": 15,
+    "w": 8,
+    "h": 8
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 8,
+    "h": 8
+   },
+   "sourceSize": {
+    "w": 8,
+    "h": 8
+   },
+   "duration": 100
+  }
+ ],
+ "meta": {
+  "app": "https://www.aseprite.org/",
+  "version": "1.3.18.6-x64",
+  "image": "ui.png",
+  "format": "RGBA8888",
+  "size": {
+   "w": 182,
+   "h": 27
+  },
+  "scale": "1",
+  "frameTags": [
+   {
+    "name": "button/normal",
+    "from": 2,
+    "to": 2,
+    "direction": "forward",
+    "color": "#000000ff"
+   },
+   {
+    "name": "button/pressed",
+    "from": 3,
+    "to": 3,
+    "direction": "forward",
+    "color": "#000000ff"
+   },
+   {
+    "name": "button/disabled",
+    "from": 4,
+    "to": 4,
+    "direction": "forward",
+    "color": "#000000ff"
+   },
+   {
+    "name": "button_green/normal",
+    "from": 5,
+    "to": 5,
+    "direction": "forward",
+    "color": "#000000ff"
+   },
+   {
+    "name": "button_green/pressed",
+    "from": 6,
+    "to": 6,
+    "direction": "forward",
+    "color": "#000000ff"
+   },
+   {
+    "name": "button_green/disabled",
+    "from": 7,
+    "to": 7,
+    "direction": "forward",
+    "color": "#000000ff"
+   },
+   {
+    "name": "pip/on",
+    "from": 12,
+    "to": 12,
+    "direction": "forward",
+    "color": "#000000ff"
+   },
+   {
+    "name": "pip/off",
+    "from": 13,
+    "to": 13,
+    "direction": "forward",
+    "color": "#000000ff"
+   },
+   {
+    "name": "tab/on",
+    "from": 15,
+    "to": 15,
+    "direction": "forward",
+    "color": "#000000ff"
+   },
+   {
+    "name": "tab/off",
+    "from": 16,
+    "to": 16,
+    "direction": "forward",
+    "color": "#000000ff"
+   }
+  ],
+  "slices": [
+   {
+    "name": "bar_fill",
+    "keys": [
+     {
+      "frame": 0,
+      "bounds": {
+       "x": 0,
+       "y": 0,
+       "w": 4,
+       "h": 4
+      },
+      "center": {
+       "x": 1,
+       "y": 1,
+       "w": 2,
+       "h": 2
+      }
+     }
+    ]
+   },
+   {
+    "name": "bar_track",
+    "keys": [
+     {
+      "frame": 0,
+      "bounds": {
+       "x": 0,
+       "y": 0,
+       "w": 8,
+       "h": 6
+      },
+      "center": {
+       "x": 2,
+       "y": 2,
+       "w": 4,
+       "h": 2
+      }
+     }
+    ]
+   },
+   {
+    "name": "button",
+    "keys": [
+     {
+      "frame": 0,
+      "bounds": {
+       "x": 0,
+       "y": 0,
+       "w": 12,
+       "h": 14
+      },
+      "center": {
+       "x": 4,
+       "y": 4,
+       "w": 4,
+       "h": 5
+      }
+     }
+    ]
+   },
+   {
+    "name": "button_green",
+    "keys": [
+     {
+      "frame": 0,
+      "bounds": {
+       "x": 0,
+       "y": 0,
+       "w": 12,
+       "h": 14
+      },
+      "center": {
+       "x": 4,
+       "y": 4,
+       "w": 4,
+       "h": 5
+      }
+     }
+    ]
+   },
+   {
+    "name": "inset",
+    "keys": [
+     {
+      "frame": 0,
+      "bounds": {
+       "x": 0,
+       "y": 0,
+       "w": 8,
+       "h": 8
+      },
+      "center": {
+       "x": 3,
+       "y": 3,
+       "w": 2,
+       "h": 2
+      }
+     }
+    ]
+   },
+   {
+    "name": "panel",
+    "keys": [
+     {
+      "frame": 0,
+      "bounds": {
+       "x": 0,
+       "y": 0,
+       "w": 16,
+       "h": 16
+      },
+      "center": {
+       "x": 4,
+       "y": 4,
+       "w": 8,
+       "h": 8
+      }
+     }
+    ]
+   },
+   {
+    "name": "row",
+    "keys": [
+     {
+      "frame": 0,
+      "bounds": {
+       "x": 0,
+       "y": 0,
+       "w": 8,
+       "h": 8
+      },
+      "center": {
+       "x": 2,
+       "y": 2,
+       "w": 4,
+       "h": 4
+      }
+     }
+    ]
+   },
+   {
+    "name": "tab",
+    "keys": [
+     {
+      "frame": 0,
+      "bounds": {
+       "x": 0,
+       "y": 0,
+       "w": 12,
+       "h": 12
+      },
+      "center": {
+       "x": 4,
+       "y": 4,
+       "w": 4,
+       "h": 4
+      }
+     }
+    ]
+   },
+   {
+    "name": "toast",
+    "keys": [
+     {
+      "frame": 0,
+      "bounds": {
+       "x": 0,
+       "y": 0,
+       "w": 8,
+       "h": 8
+      },
+      "center": {
+       "x": 3,
+       "y": 3,
+       "w": 2,
+       "h": 2
+      }
+     }
+    ]
+   }
+  ]
+ }
+}
