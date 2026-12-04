@@ -1,4 +1,4 @@
-import{Pt as e,Q as t,pt as n}from"./game-BSZyRTd2.js";var r={name:`local-uniform-bit`,vertex:{header:`
+import{Pt as e,Q as t,pt as n}from"./game-DZa1Oc8Y.js";var r={name:`local-uniform-bit`,vertex:{header:`
 
             struct LocalUniforms {
                 uTransformMatrix:mat3x3<f32>,
