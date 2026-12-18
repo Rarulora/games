@@ -1209,6 +1209,28 @@
     "h": 12
    },
    "duration": 100
+  },
+  {
+   "filename": "icon/wardrobe/0",
+   "frame": {
+    "x": 91,
+    "y": 78,
+    "w": 12,
+    "h": 12
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 12,
+    "h": 12
+   },
+   "sourceSize": {
+    "w": 12,
+    "h": 12
+   },
+   "duration": 100
   }
  ],
  "meta": {
@@ -1604,6 +1626,13 @@
     "name": "icon/relic_kings_seal",
     "from": 54,
     "to": 54,
+    "direction": "forward",
+    "color": "#000000ff"
+   },
+   {
+    "name": "icon/wardrobe",
+    "from": 55,
+    "to": 55,
     "direction": "forward",
     "color": "#000000ff"
    }

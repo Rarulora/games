@@ -3,8 +3,8 @@
   {
    "filename": "decal_a",
    "frame": {
-    "x": 291,
-    "y": 23,
+    "x": 443,
+    "y": 31,
     "w": 17,
     "h": 4
    },
@@ -25,8 +25,8 @@
   {
    "filename": "decal_b",
    "frame": {
-    "x": 291,
-    "y": 14,
+    "x": 461,
+    "y": 31,
     "w": 9,
     "h": 4
    },
@@ -47,8 +47,8 @@
   {
    "filename": "far",
    "frame": {
-    "x": 129,
-    "y": 158,
+    "x": 257,
+    "y": 61,
     "w": 128,
     "h": 44
    },
@@ -69,8 +69,8 @@
   {
    "filename": "ground",
    "frame": {
-    "x": 129,
-    "y": 203,
+    "x": 418,
+    "y": 0,
     "w": 64,
     "h": 30
    },
@@ -91,8 +91,8 @@
   {
    "filename": "lantern/burn/0",
    "frame": {
-    "x": 303,
-    "y": 8,
+    "x": 501,
+    "y": 27,
     "w": 5,
     "h": 14
    },
@@ -113,8 +113,8 @@
   {
    "filename": "lantern/burn/1",
    "frame": {
-    "x": 309,
-    "y": 8,
+    "x": 507,
+    "y": 27,
     "w": 5,
     "h": 14
    },
@@ -135,8 +135,8 @@
   {
    "filename": "lantern/burn/2",
    "frame": {
-    "x": 315,
-    "y": 8,
+    "x": 431,
+    "y": 31,
     "w": 5,
     "h": 14
    },
@@ -157,8 +157,8 @@
   {
    "filename": "lantern/burn/3",
    "frame": {
-    "x": 285,
-    "y": 13,
+    "x": 437,
+    "y": 31,
     "w": 5,
     "h": 14
    },
@@ -179,8 +179,8 @@
   {
    "filename": "mid",
    "frame": {
-    "x": 129,
-    "y": 97,
+    "x": 257,
+    "y": 0,
     "w": 160,
     "h": 60
    },
@@ -201,7 +201,7 @@
   {
    "filename": "moon",
    "frame": {
-    "x": 258,
+    "x": 483,
     "y": 0,
     "w": 26,
     "h": 26
@@ -223,30 +223,30 @@
   {
    "filename": "sky",
    "frame": {
-    "x": 129,
+    "x": 0,
     "y": 0,
-    "w": 128,
-    "h": 96
+    "w": 256,
+    "h": 432
    },
    "rotated": false,
    "trimmed": false,
    "spriteSourceSize": {
     "x": 0,
     "y": 0,
-    "w": 128,
-    "h": 96
+    "w": 256,
+    "h": 432
    },
    "sourceSize": {
-    "w": 128,
-    "h": 96
+    "w": 256,
+    "h": 432
    },
    "duration": 100
   },
   {
    "filename": "stand_a",
    "frame": {
-    "x": 285,
-    "y": 0,
+    "x": 483,
+    "y": 27,
     "w": 9,
     "h": 12
    },
@@ -267,8 +267,8 @@
   {
    "filename": "stand_b",
    "frame": {
-    "x": 295,
-    "y": 0,
+    "x": 493,
+    "y": 27,
     "w": 7,
     "h": 13
    },
@@ -289,8 +289,8 @@
   {
    "filename": "stand_c",
    "frame": {
-    "x": 303,
-    "y": 0,
+    "x": 418,
+    "y": 31,
     "w": 12,
     "h": 7
    },
@@ -305,28 +305,6 @@
    "sourceSize": {
     "w": 12,
     "h": 7
-   },
-   "duration": 100
-  },
-  {
-   "filename": "zenith",
-   "frame": {
-    "x": 0,
-    "y": 0,
-    "w": 128,
-    "h": 256
-   },
-   "rotated": false,
-   "trimmed": false,
-   "spriteSourceSize": {
-    "x": 0,
-    "y": 0,
-    "w": 128,
-    "h": 256
-   },
-   "sourceSize": {
-    "w": 128,
-    "h": 256
    },
    "duration": 100
   }
@@ -337,8 +315,8 @@
   "image": "graveyard.png",
   "format": "RGBA8888",
   "size": {
-   "w": 320,
-   "h": 256
+   "w": 512,
+   "h": 432
   },
   "scale": "1",
   "frameTags": [

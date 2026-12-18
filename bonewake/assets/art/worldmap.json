@@ -1,0 +1,688 @@
+{
+ "frames": [
+  {
+   "filename": "abbey",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 384,
+    "h": 200
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 384,
+    "h": 200
+   },
+   "sourceSize": {
+    "w": 384,
+    "h": 200
+   },
+   "duration": 100
+  },
+  {
+   "filename": "blackwood",
+   "frame": {
+    "x": 385,
+    "y": 0,
+    "w": 384,
+    "h": 200
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 384,
+    "h": 200
+   },
+   "sourceSize": {
+    "w": 384,
+    "h": 200
+   },
+   "duration": 100
+  },
+  {
+   "filename": "capital",
+   "frame": {
+    "x": 770,
+    "y": 0,
+    "w": 384,
+    "h": 200
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 384,
+    "h": 200
+   },
+   "sourceSize": {
+    "w": 384,
+    "h": 200
+   },
+   "duration": 100
+  },
+  {
+   "filename": "cathedral",
+   "frame": {
+    "x": 1155,
+    "y": 0,
+    "w": 384,
+    "h": 200
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 384,
+    "h": 200
+   },
+   "sourceSize": {
+    "w": 384,
+    "h": 200
+   },
+   "duration": 100
+  },
+  {
+   "filename": "college",
+   "frame": {
+    "x": 0,
+    "y": 201,
+    "w": 384,
+    "h": 200
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 384,
+    "h": 200
+   },
+   "sourceSize": {
+    "w": 384,
+    "h": 200
+   },
+   "duration": 100
+  },
+  {
+   "filename": "gate",
+   "frame": {
+    "x": 385,
+    "y": 201,
+    "w": 384,
+    "h": 200
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 384,
+    "h": 200
+   },
+   "sourceSize": {
+    "w": 384,
+    "h": 200
+   },
+   "duration": 100
+  },
+  {
+   "filename": "graveyard",
+   "frame": {
+    "x": 770,
+    "y": 201,
+    "w": 384,
+    "h": 200
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 384,
+    "h": 200
+   },
+   "sourceSize": {
+    "w": 384,
+    "h": 200
+   },
+   "duration": 100
+  },
+  {
+   "filename": "keep",
+   "frame": {
+    "x": 1155,
+    "y": 201,
+    "w": 384,
+    "h": 200
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 384,
+    "h": 200
+   },
+   "sourceSize": {
+    "w": 384,
+    "h": 200
+   },
+   "duration": 100
+  },
+  {
+   "filename": "markers/node_done/0",
+   "frame": {
+    "x": 1540,
+    "y": 0,
+    "w": 18,
+    "h": 18
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 18,
+    "h": 18
+   },
+   "sourceSize": {
+    "w": 18,
+    "h": 18
+   },
+   "duration": 350
+  },
+  {
+   "filename": "markers/node_open/0",
+   "frame": {
+    "x": 1559,
+    "y": 0,
+    "w": 18,
+    "h": 18
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 18,
+    "h": 18
+   },
+   "sourceSize": {
+    "w": 18,
+    "h": 18
+   },
+   "duration": 350
+  },
+  {
+   "filename": "markers/node_lock/0",
+   "frame": {
+    "x": 1578,
+    "y": 0,
+    "w": 18,
+    "h": 18
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 18,
+    "h": 18
+   },
+   "sourceSize": {
+    "w": 18,
+    "h": 18
+   },
+   "duration": 350
+  },
+  {
+   "filename": "markers/node_sel/0",
+   "frame": {
+    "x": 1597,
+    "y": 0,
+    "w": 18,
+    "h": 18
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 18,
+    "h": 18
+   },
+   "sourceSize": {
+    "w": 18,
+    "h": 18
+   },
+   "duration": 350
+  },
+  {
+   "filename": "markers/node_sel/1",
+   "frame": {
+    "x": 1616,
+    "y": 0,
+    "w": 18,
+    "h": 18
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 18,
+    "h": 18
+   },
+   "sourceSize": {
+    "w": 18,
+    "h": 18
+   },
+   "duration": 350
+  },
+  {
+   "filename": "markers/hero_done/0",
+   "frame": {
+    "x": 1635,
+    "y": 0,
+    "w": 18,
+    "h": 18
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 18,
+    "h": 18
+   },
+   "sourceSize": {
+    "w": 18,
+    "h": 18
+   },
+   "duration": 350
+  },
+  {
+   "filename": "markers/hero_open/0",
+   "frame": {
+    "x": 1654,
+    "y": 0,
+    "w": 18,
+    "h": 18
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 18,
+    "h": 18
+   },
+   "sourceSize": {
+    "w": 18,
+    "h": 18
+   },
+   "duration": 350
+  },
+  {
+   "filename": "markers/hero_lock/0",
+   "frame": {
+    "x": 1673,
+    "y": 0,
+    "w": 18,
+    "h": 18
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 18,
+    "h": 18
+   },
+   "sourceSize": {
+    "w": 18,
+    "h": 18
+   },
+   "duration": 350
+  },
+  {
+   "filename": "markers/boss_done/0",
+   "frame": {
+    "x": 1692,
+    "y": 0,
+    "w": 18,
+    "h": 18
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 18,
+    "h": 18
+   },
+   "sourceSize": {
+    "w": 18,
+    "h": 18
+   },
+   "duration": 350
+  },
+  {
+   "filename": "markers/boss_open/0",
+   "frame": {
+    "x": 1711,
+    "y": 0,
+    "w": 18,
+    "h": 18
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 18,
+    "h": 18
+   },
+   "sourceSize": {
+    "w": 18,
+    "h": 18
+   },
+   "duration": 350
+  },
+  {
+   "filename": "markers/boss_lock/0",
+   "frame": {
+    "x": 1730,
+    "y": 0,
+    "w": 18,
+    "h": 18
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 18,
+    "h": 18
+   },
+   "sourceSize": {
+    "w": 18,
+    "h": 18
+   },
+   "duration": 350
+  },
+  {
+   "filename": "markers/raid_pin/0",
+   "frame": {
+    "x": 1749,
+    "y": 0,
+    "w": 18,
+    "h": 18
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 18,
+    "h": 18
+   },
+   "sourceSize": {
+    "w": 18,
+    "h": 18
+   },
+   "duration": 350
+  },
+  {
+   "filename": "markers/banner/0",
+   "frame": {
+    "x": 1768,
+    "y": 0,
+    "w": 18,
+    "h": 18
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 18,
+    "h": 18
+   },
+   "sourceSize": {
+    "w": 18,
+    "h": 18
+   },
+   "duration": 350
+  },
+  {
+   "filename": "markers/banner/1",
+   "frame": {
+    "x": 1787,
+    "y": 0,
+    "w": 18,
+    "h": 18
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 18,
+    "h": 18
+   },
+   "sourceSize": {
+    "w": 18,
+    "h": 18
+   },
+   "duration": 350
+  },
+  {
+   "filename": "markers/sign_prev/0",
+   "frame": {
+    "x": 1806,
+    "y": 0,
+    "w": 18,
+    "h": 18
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 18,
+    "h": 18
+   },
+   "sourceSize": {
+    "w": 18,
+    "h": 18
+   },
+   "duration": 350
+  },
+  {
+   "filename": "markers/sign_next/0",
+   "frame": {
+    "x": 1825,
+    "y": 0,
+    "w": 18,
+    "h": 18
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 18,
+    "h": 18
+   },
+   "sourceSize": {
+    "w": 18,
+    "h": 18
+   },
+   "duration": 350
+  },
+  {
+   "filename": "marsh",
+   "frame": {
+    "x": 0,
+    "y": 402,
+    "w": 384,
+    "h": 200
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 384,
+    "h": 200
+   },
+   "sourceSize": {
+    "w": 384,
+    "h": 200
+   },
+   "duration": 100
+  },
+  {
+   "filename": "village",
+   "frame": {
+    "x": 385,
+    "y": 402,
+    "w": 384,
+    "h": 200
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 384,
+    "h": 200
+   },
+   "sourceSize": {
+    "w": 384,
+    "h": 200
+   },
+   "duration": 100
+  }
+ ],
+ "meta": {
+  "app": "https://www.aseprite.org/",
+  "version": "1.3.18.6-x64",
+  "image": "worldmap.png",
+  "format": "RGBA8888",
+  "size": {
+   "w": 1843,
+   "h": 602
+  },
+  "scale": "1",
+  "frameTags": [
+   {
+    "name": "markers/node_done",
+    "from": 8,
+    "to": 8,
+    "direction": "forward",
+    "color": "#000000ff"
+   },
+   {
+    "name": "markers/node_open",
+    "from": 9,
+    "to": 9,
+    "direction": "forward",
+    "color": "#000000ff"
+   },
+   {
+    "name": "markers/node_lock",
+    "from": 10,
+    "to": 10,
+    "direction": "forward",
+    "color": "#000000ff"
+   },
+   {
+    "name": "markers/node_sel",
+    "from": 11,
+    "to": 12,
+    "direction": "forward",
+    "color": "#000000ff"
+   },
+   {
+    "name": "markers/hero_done",
+    "from": 13,
+    "to": 13,
+    "direction": "forward",
+    "color": "#000000ff"
+   },
+   {
+    "name": "markers/hero_open",
+    "from": 14,
+    "to": 14,
+    "direction": "forward",
+    "color": "#000000ff"
+   },
+   {
+    "name": "markers/hero_lock",
+    "from": 15,
+    "to": 15,
+    "direction": "forward",
+    "color": "#000000ff"
+   },
+   {
+    "name": "markers/boss_done",
+    "from": 16,
+    "to": 16,
+    "direction": "forward",
+    "color": "#000000ff"
+   },
+   {
+    "name": "markers/boss_open",
+    "from": 17,
+    "to": 17,
+    "direction": "forward",
+    "color": "#000000ff"
+   },
+   {
+    "name": "markers/boss_lock",
+    "from": 18,
+    "to": 18,
+    "direction": "forward",
+    "color": "#000000ff"
+   },
+   {
+    "name": "markers/raid_pin",
+    "from": 19,
+    "to": 19,
+    "direction": "forward",
+    "color": "#000000ff"
+   },
+   {
+    "name": "markers/banner",
+    "from": 20,
+    "to": 21,
+    "direction": "forward",
+    "color": "#000000ff"
+   },
+   {
+    "name": "markers/sign_prev",
+    "from": 22,
+    "to": 22,
+    "direction": "forward",
+    "color": "#000000ff"
+   },
+   {
+    "name": "markers/sign_next",
+    "from": 23,
+    "to": 23,
+    "direction": "forward",
+    "color": "#000000ff"
+   }
+  ],
+  "slices": []
+ }
+}
